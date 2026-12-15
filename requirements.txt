@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+httpx
+sqlalchemy
+pg8000
+redis
+python-dotenv
+pytest
+pytest-asyncio
